@@ -470,7 +470,8 @@ html {
   position: relative;
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
+  /* Sizes to its content. A 100vh floor leaves a void either above or below
+     the foot on tall screens, depending on margin-top. */
   padding: clamp(2rem, 5vh, 3.2rem) 0 clamp(2rem, 5vh, 3rem);
 }
 
