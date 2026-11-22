@@ -696,7 +696,9 @@ html {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: clamp(1.5rem, 4vw, 3.5rem);
-  margin-top: auto;
+  /* Sits right after the content. margin-top: auto would push it to the
+     bottom of the 100vh hero and leave a void above it on tall screens. */
+  margin-top: 0;
   padding-top: clamp(2.5rem, 7vh, 4.5rem);
 }
 
