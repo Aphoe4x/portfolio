@@ -2225,6 +2225,12 @@ body.is-locked {
    -------------------------------------------------------------------------- */
 
 @media (min-width: 941px) {
+  /* The first section already carries its own top padding, so the hero's
+     bottom padding would stack on it and leave a double gap above Work. */
+  .hero {
+    padding-bottom: 0;
+  }
+
   .rail {
     width: min(1220px, 100%);
     margin-inline: auto;
