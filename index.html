@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Afolabi Abdulbasit Opeyemi | Backend and full-stack developer</title>
-<meta name="description" content="Backend and full-stack developer in Lagos. I build web products with PHP, Laravel and Node.js. Open to full-time remote work." />
+<meta name="description" content="Backend and full-stack developer in Lagos. I build production web services with PHP, Laravel and Node.js: REST APIs, payment integrations and data layers. Open to full-time remote work." />
 <meta name="author" content="Afolabi Abdulbasit Opeyemi" />
 <meta name="theme-color" content="#0a0a0a" />
 <meta name="color-scheme" content="light" />
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://aphoe4x.github.io/portfolio/" />
 <meta property="og:site_name" content="aphoe" />
 <meta property="og:title" content="Afolabi Abdulbasit Opeyemi | Backend and full-stack developer" />
-<meta property="og:description" content="Backend and full-stack developer in Lagos. PHP, Laravel and Node.js. Three years in production. Open to full-time remote work." />
+<meta property="og:description" content="Backend and full-stack developer in Lagos. PHP, Laravel and Node.js. REST APIs, payment integrations and data layers. Open to full-time remote work." />
 <meta property="og:image" content="https://aphoe4x.github.io/portfolio/assets/og.png" />
 <meta property="og:image:type" content="image/png" />
 <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="A clean editorial card with the name Afolabi Abdulbasit Opeyemi, backend and full-stack developer, and selected work: Ziki, Inside the Engine and Job radar." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Afolabi Abdulbasit Opeyemi | Backend and full-stack developer" />
-<meta name="twitter:description" content="Backend and full-stack developer in Lagos. PHP, Laravel and Node.js. Three years in production. Open to full-time remote work." />
+<meta name="twitter:description" content="Backend and full-stack developer in Lagos. PHP, Laravel and Node.js. REST APIs, payment integrations and data layers. Open to full-time remote work." />
 <meta name="twitter:image" content="https://aphoe4x.github.io/portfolio/assets/og.png" />
 <meta name="twitter:image:alt" content="A clean editorial card with the name Afolabi Abdulbasit Opeyemi, backend and full-stack developer, and selected work: Ziki, Inside the Engine and Job radar." />
 <script type="application/ld+json">
@@ -37,7 +37,7 @@
   "address": { "@type": "PostalAddress", "addressLocality": "Lagos", "addressCountry": "NG" },
   "url": "https://aphoe4x.github.io/portfolio/",
   "sameAs": ["https://github.com/Aphoe4x"],
-  "knowsAbout": ["PHP", "Laravel", "Node.js", "React", "MySQL", "PostgreSQL", "REST APIs"]
+  "knowsAbout": ["PHP", "Laravel", "Node.js", "Express", "React", "MySQL", "PostgreSQL", "WordPress", "WooCommerce", "Docker", "REST APIs"]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -135,12 +135,12 @@
         <div class="hero-lede">
           <p class="manifesto reveal" style="--i: 2">
             Backend and full-stack developer. I ship web products
-            <span class="hl">that stay shipped</span>, from payment flows
-            to realtime rooms.
+            <span class="hl">that stay shipped</span>: REST APIs, payment
+            flows, realtime rooms and the data layers under them.
           </p>
           <div class="hero-meta reveal" style="--i: 3">
             <p class="hero-fullname">Afolabi Abdulbasit Opeyemi</p>
-            <p class="hero-sub">PHP, Laravel and Node.js. Three years in production.</p>
+            <p class="hero-sub">PHP, Laravel and Node.js. Three years shipping to live customers.</p>
           </div>
         </div>
 
@@ -165,10 +165,10 @@
         <div class="foot-block reveal" style="--i: 5">
           <p class="label">the stack</p>
           <ul class="stack-list">
-            <li><span class="stack-key">Backend</span><span class="stack-val">PHP, Laravel, Node.js</span></li>
+            <li><span class="stack-key">Backend</span><span class="stack-val">PHP, Laravel, Node.js, Express</span></li>
             <li><span class="stack-key">Data</span><span class="stack-val">MySQL, PostgreSQL</span></li>
             <li><span class="stack-key">Frontend</span><span class="stack-val">React, Next.js, Tailwind</span></li>
-            <li><span class="stack-key">Ship</span><span class="stack-val">Docker, Render, Vercel</span></li>
+            <li><span class="stack-key">Ship</span><span class="stack-val">Docker, Render, Vercel, Railway</span></li>
           </ul>
           <span class="pill-amber">3+ years in production</span>
         </div>
@@ -233,7 +233,7 @@
                     <h3 class="back-name">Ziki</h3>
                   </div>
                 </div>
-                <p class="back-text">Contributed to Ziki at HNG15. Agents claim issues, submit pull requests with test proof, and humans gate the merges. The work includes an agent feed and escalating permissions.</p>
+                <p class="back-text">Contributed to Ziki at HNG15. Agents claim issues, submit pull requests with test proof, and humans gate the merges. The work includes an agent feed, escalating permissions and a merged marketing-to-live feature.</p>
                 <p class="back-stack">Next.js, TypeScript, Prisma, PostgreSQL</p>
                 <div class="back-actions">
                   <a class="back-btn is-amber" href="https://ziki.dev" target="_blank" rel="noopener noreferrer">Live site</a>
@@ -346,7 +346,7 @@
                     <h3 class="back-name">Book with Aphoe</h3>
                   </div>
                 </div>
-                <p class="back-text">Companies publish services and prices, clients compare and book. Double bookings are stopped at the database layer with transactional locking.</p>
+                <p class="back-text">Companies publish services and prices, clients compare and book. Role-based access and server-side pricing keep the flow honest, and double bookings are stopped at the database layer with transactional locking.</p>
                 <p class="back-stack">Laravel, MySQL</p>
                 <div class="back-actions">
                   <a class="back-btn is-amber" href="https://book-with-aphoe.onrender.com" target="_blank" rel="noopener noreferrer">Live site</a>
@@ -407,7 +407,7 @@
           <ul class="project-rows">
             <li class="project-row">
               <a class="project-name" href="https://ziki.dev" target="_blank" rel="noopener noreferrer">Ziki</a>
-              <p class="project-desc">Contributed to an AI issue tracker where agents claim work and humans gate merges.</p>
+              <p class="project-desc">Contributed to an AI issue tracker where agents claim work and humans gate merges, including a merged marketing-to-live feature.</p>
             </li>
             <li class="project-row">
               <a class="project-name" href="https://aphoe4x.github.io/inside-the-engine/" target="_blank" rel="noopener noreferrer">Inside the Engine</a>
@@ -421,7 +421,7 @@
             </li>
             <li class="project-row">
               <a class="project-name" href="https://shop-website-dun.vercel.app" target="_blank" rel="noopener noreferrer">shop-website</a>
-              <p class="project-desc">Online shop with a catalogue, cart, checkout, orders and Google sign-in.</p>
+              <p class="project-desc">Online shop with a catalogue, cart, checkout, Google sign-in, Mailgun receipts and an Expo app sharing one API.</p>
               <span class="project-links"><a href="https://github.com/Aphoe4x/shop-website" target="_blank" rel="noopener noreferrer">Code</a></span>
             </li>
             <li class="project-row">
@@ -431,12 +431,12 @@
             </li>
             <li class="project-row">
               <a class="project-name" href="https://naija-whot.start.ng/" target="_blank" rel="noopener noreferrer">Whot</a>
-              <p class="project-desc">Nigerian card game with a rules engine and realtime rooms.</p>
+              <p class="project-desc">Nigerian card game with a rules engine, AI table, realtime rooms and Docker.</p>
               <span class="project-links"><a href="https://github.com/Aphoe4x/whot" target="_blank" rel="noopener noreferrer">Code</a></span>
             </li>
             <li class="project-row">
               <a class="project-name" href="https://todo-list-afolabi.netlify.app" target="_blank" rel="noopener noreferrer">Todo List</a>
-              <p class="project-desc">Tasks, calendar, kanban and a Pomodoro timer in vanilla JavaScript.</p>
+              <p class="project-desc">Tasks, calendar, kanban, a Pomodoro timer and dark mode in vanilla JavaScript.</p>
               <span class="project-links"><a href="https://github.com/Aphoe4x/todo-list" target="_blank" rel="noopener noreferrer">Code</a></span>
             </li>
             <li class="project-row">
@@ -458,10 +458,10 @@
       <div class="about-grid">
         <div class="about-copy reveal" style="--i: 2">
           <p>
-            I am Afolabi Abdulbasit Opeyemi, a backend-leaning full-stack developer in Lagos. Most of my work is PHP and Laravel on the server, Node.js when a project calls for it, and interfaces in plain JavaScript, React or Tailwind.
+            I am Afolabi Abdulbasit Opeyemi, a backend-leaning full-stack developer in Lagos. Most of my work is PHP and Laravel on the server, Node.js and Express when a project calls for it, and interfaces in plain JavaScript, React or Tailwind. I build production web services: REST APIs, payment integrations, and MySQL or PostgreSQL data layers.
           </p>
           <p>
-            I have shipped for teams in the UK, Canada and Nigeria: a WordPress site for a national employment organisation, payment flows for an art marketplace, a multi-company booking marketplace, an online shop, and a Whot game with realtime rooms. I finished HNG15 as a finalist along the way.
+            I have shipped for teams in the UK, Canada and Nigeria: a WordPress and WooCommerce site for a national employment organisation, payment flows for an art marketplace, a multi-company booking marketplace, an online shop, and a Whot game with realtime rooms. I finished HNG15 as a finalist along the way.
           </p>
           <p>
             I like small tools that solve one problem well, tests that catch real mistakes, and code someone else can pick up on a Monday.
@@ -507,8 +507,9 @@
             <span class="job-time">Sep - Nov 2026</span>
           </div>
           <ul class="job-points">
-            <li>Finalist in a competitive cohort building AI product features with agentic coding tools in a Git-based workflow.</li>
-            <li>Contributed to Ziki and shipped an e-commerce app on React and Express, plus containerised PHP services.</li>
+            <li>Finalist in a competitive engineering cohort building AI product features with agentic coding tools in a Git-based workflow.</li>
+            <li>Shipped full-stack features end to end, including contributions to the Ziki issue tracker, an e-commerce app with React, Node.js and Supabase, and containerised PHP services on Docker and Render.</li>
+            <li>Worked from PRDs, AGENTS.md context files and deployment checklists.</li>
           </ul>
         </li>
 
@@ -523,7 +524,8 @@
           </div>
           <ul class="job-points">
             <li>Maintained a live WordPress site for an international organisation, modifying themes and plugins.</li>
-            <li>Managed WP Engine staging to production deploys with pre-release testing and WooCommerce fixes.</li>
+            <li>Managed WP Engine staging-to-production deploys with pre-release testing.</li>
+            <li>Resolved backend issues and adjusted WooCommerce configuration.</li>
           </ul>
         </li>
 
@@ -538,7 +540,8 @@
           </div>
           <ul class="job-points">
             <li>Delivered backend fixes and features in PHP and Laravel on a production application.</li>
-            <li>Optimised MySQL queries and structures, and integrated payment APIs with webhook handling.</li>
+            <li>Optimised MySQL queries and database structures.</li>
+            <li>Integrated third-party payment APIs with server-to-server calls and webhook handling.</li>
           </ul>
         </li>
 
@@ -604,7 +607,7 @@
           <h3 class="suit-name">Backend</h3>
           <p class="suit-line">The part I am hired for.</p>
           <ul class="suit-tags">
-            <li>PHP</li><li>Laravel</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>OAuth 2.0</li><li>Webhooks</li><li>AI/LLM integration</li>
+            <li>PHP</li><li>Laravel</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>MVC</li><li>OAuth 2.0</li><li>Payments</li><li>Webhooks</li><li>AI/LLM integration</li>
           </ul>
         </article>
 
@@ -640,7 +643,7 @@
           <h3 class="suit-name">Tooling</h3>
           <p class="suit-line">The unglamorous half of shipping.</p>
           <ul class="suit-tags">
-            <li>Git</li><li>Docker</li><li>Postman</li><li>CI/CD</li><li>Vitest</li><li>Vercel</li><li>Render</li><li>WP Engine</li><li>cPanel</li>
+            <li>Git</li><li>Docker</li><li>Postman</li><li>CI/CD</li><li>Vitest</li><li>Vercel</li><li>Render</li><li>Railway</li><li>WP Engine</li><li>cPanel</li><li>WordPress</li><li>WooCommerce</li><li>AI workflows</li>
           </ul>
         </article>
         </div>
