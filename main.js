@@ -412,22 +412,40 @@
   var allProjects = document.getElementById('all-projects');
 
   if (allProjectsBtn && allProjects) {
-    allProjectsBtn.addEventListener('click', function () {
-      var willOpen = allProjects.hasAttribute('hidden');
-
-      if (willOpen) {
+    var syncAllProjects = function (open) {
+      if (open) {
         allProjects.removeAttribute('hidden');
       } else {
         allProjects.setAttribute('hidden', '');
       }
 
-      allProjectsBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
-      allProjectsBtn.classList.toggle('is-open', willOpen);
+      allProjectsBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      allProjectsBtn.classList.toggle('is-open', open);
+    };
+
+    allProjectsBtn.addEventListener('click', function (event) {
+      event.preventDefault();
+
+      var willOpen = allProjects.hasAttribute('hidden');
+
+      /* Drop a hash left by the no-JS path so :target cannot pin it open. */
+      if (window.location.hash === '#all-projects') {
+        try {
+          window.history.replaceState(null, '', window.location.pathname + window.location.search);
+        } catch (error) {}
+      }
+
+      syncAllProjects(willOpen);
 
       if (willOpen) {
         allProjects.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
+
+    /* A shared or no-JS link lands on the hash, so match that state. */
+    if (window.location.hash === '#all-projects') {
+      syncAllProjects(true);
+    }
   }
 
   /* ------------------------------------------------------------------------

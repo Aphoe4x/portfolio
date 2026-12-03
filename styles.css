@@ -916,6 +916,12 @@ a.shuffle {
   margin-top: 1.5rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--line);
+  scroll-margin-top: 5rem;
+}
+
+/* No-JS fallback: the all projects link opens the list through the URL hash. */
+#all-projects:target {
+  display: block;
 }
 
 .all-projects-head {

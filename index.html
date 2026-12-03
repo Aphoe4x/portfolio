@@ -41,8 +41,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=2" />
-<script src="main.js?v=2" defer></script>
+<link rel="stylesheet" href="styles.css?v=3" />
+<script src="main.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -198,13 +198,13 @@
       <div class="block-head reveal" style="--i: 1">
         <p class="label">selected</p>
         <div class="head-actions">
-          <button class="shuffle" id="allProjectsBtn" type="button" aria-expanded="false" aria-controls="all-projects">
+          <a class="shuffle" id="allProjectsBtn" href="#all-projects" role="button" aria-expanded="false" aria-controls="all-projects" title="Open the full project list">
             all projects
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
-          </button>
-          <button class="shuffle" id="shuffle" type="button">
+          </a>
+          <button class="shuffle" id="shuffle" type="button" title="Re-deal the project cards" aria-label="Re-deal the project cards">
             shuffle
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M3 7h3.5c1.2 0 2.2.6 2.9 1.6l5.2 7.8c.6 1 1.7 1.6 2.9 1.6H21" />
