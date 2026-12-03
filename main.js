@@ -405,6 +405,32 @@
   }
 
   /* ------------------------------------------------------------------------
+     All projects: open the full list in place, no second page
+     ---------------------------------------------------------------------- */
+
+  var allProjectsBtn = document.getElementById('allProjectsBtn');
+  var allProjects = document.getElementById('all-projects');
+
+  if (allProjectsBtn && allProjects) {
+    allProjectsBtn.addEventListener('click', function () {
+      var willOpen = allProjects.hasAttribute('hidden');
+
+      if (willOpen) {
+        allProjects.removeAttribute('hidden');
+      } else {
+        allProjects.setAttribute('hidden', '');
+      }
+
+      allProjectsBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      allProjectsBtn.classList.toggle('is-open', willOpen);
+
+      if (willOpen) {
+        allProjects.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      Shuffle: gather the spread and deal it again
      ---------------------------------------------------------------------- */
 

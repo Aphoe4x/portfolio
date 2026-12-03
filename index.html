@@ -143,12 +143,12 @@
         </div>
 
         <figure class="hero-hand reveal" style="--i: 3">
-          <div class="fan" id="fan" role="group" aria-label="Five shipped projects">
+          <div class="fan" id="fan" role="group" aria-label="Five selected projects">
             <a class="fan-card" href="#project-ziki" aria-label="Ziki, jump to project" style="--i: 0; --logo: url('assets/projects/ziki.svg'); --plate: #1a1a19" data-corner="01">
               <span class="fan-face"><span class="fan-name">Ziki</span></span>
             </a>
-            <a class="fan-card is-wild" href="#project-whot" aria-label="Whot, jump to project" style="--i: 1; --logo: url('assets/projects/whot.svg'); --plate: #07351f" data-corner="02">
-              <span class="fan-face"><span class="fan-name">Whot</span></span>
+            <a class="fan-card is-wild" href="#project-engine" aria-label="Inside the Engine, jump to project" style="--i: 1; --logo: url('assets/projects/engine.svg'); --plate: #16233a" data-corner="02">
+              <span class="fan-face"><span class="fan-name">Engine</span></span>
             </a>
             <a class="fan-card" href="#project-shop" aria-label="Shop website, jump to project" style="--i: 2; --logo: url('assets/projects/shop-192.png'); --plate: #0f7b4f" data-corner="03">
               <span class="fan-face"><span class="fan-name">Shop</span></span>
@@ -156,18 +156,18 @@
             <a class="fan-card" href="#project-book" aria-label="Book with Aphoe, jump to project" style="--i: 3; --logo: url('assets/projects/book.svg'); --plate: #2563eb" data-corner="04">
               <span class="fan-face"><span class="fan-name">Book</span></span>
             </a>
-            <a class="fan-card" href="#project-todo" aria-label="Todo List, jump to project" style="--i: 4; --logo: url('assets/projects/todo.svg'); --plate: #5f5f59" data-corner="05">
-              <span class="fan-face"><span class="fan-name">Todo</span></span>
+            <a class="fan-card" href="#project-radar" aria-label="Job radar, jump to project" style="--i: 4; --logo: url('assets/projects/radar.svg'); --plate: #1e5b3d" data-corner="05">
+              <span class="fan-face"><span class="fan-name">Radar</span></span>
             </a>
           </div>
-          <figcaption class="hand-caption">five cards, five things I shipped</figcaption>
+          <figcaption class="hand-caption">five cards, five selected projects</figcaption>
         </figure>
       </div>
 
       <div class="hero-foot">
         <div class="foot-block reveal" style="--i: 4">
           <p class="label">currently</p>
-          <h2 class="foot-title">Shipping Ziki, and losing at Whot.</h2>
+          <h2 class="foot-title">Building useful tools, and contributing to Ziki.</h2>
           <p class="foot-text">
             HNG15 finalist. Ready to start full time. I have shipped for teams in the UK, Canada and Nigeria, so time zones are no obstacle.
           </p>
@@ -196,15 +196,23 @@
     <section class="block" id="work">
       <h2 class="mega reveal">Work</h2>
       <div class="block-head reveal" style="--i: 1">
-        <p class="label">projects</p>
-        <button class="shuffle" id="shuffle" type="button">
-          shuffle
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M3 7h3.5c1.2 0 2.2.6 2.9 1.6l5.2 7.8c.6 1 1.7 1.6 2.9 1.6H21" />
-            <path d="M3 17h3.5c1.2 0 2.2-.6 2.9-1.6l5.2-7.8C15.2 6.6 16.3 6 17.5 6H21" />
-            <path d="M18 3l3 3-3 3M18 15l3 3-3 3" />
-          </svg>
-        </button>
+        <p class="label">selected</p>
+        <div class="head-actions">
+          <button class="shuffle" id="allProjectsBtn" type="button" aria-expanded="false" aria-controls="all-projects">
+            all projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+          <button class="shuffle" id="shuffle" type="button">
+            shuffle
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 7h3.5c1.2 0 2.2.6 2.9 1.6l5.2 7.8c.6 1 1.7 1.6 2.9 1.6H21" />
+              <path d="M3 17h3.5c1.2 0 2.2-.6 2.9-1.6l5.2-7.8C15.2 6.6 16.3 6 17.5 6H21" />
+              <path d="M18 3l3 3-3 3M18 15l3 3-3 3" />
+            </svg>
+          </button>
+        </div>
       </div>
 
       <div class="work-grid">
@@ -220,7 +228,7 @@
                       <span class="card-live">live ↗</span>
                     </span>
                     <span class="card-name" id="name-ziki">Ziki</span>
-                    <span class="card-line" id="line-ziki">An issue tracker where AI agents claim work and humans gate the merges.</span>
+                    <span class="card-line" id="line-ziki">Contributed to an issue tracker where AI agents claim work and humans gate the merges.</span>
                     <span class="card-tags">
                       <span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span>
                     </span>
@@ -243,7 +251,7 @@
                     <h3 class="back-name">Ziki</h3>
                   </div>
                 </div>
-                <p class="back-text">Agents claim issues, submit pull requests with test proof, and humans gate the merges. Built at HNG15, with an agent work feed and escalating permissions.</p>
+                <p class="back-text">Contributed to Ziki at HNG15. Agents claim issues, submit pull requests with test proof, and humans gate the merges. The work includes an agent feed and escalating permissions.</p>
                 <p class="back-stack">Next.js, TypeScript, Prisma, PostgreSQL</p>
                 <div class="back-actions">
                   <a class="back-btn is-amber" href="https://ziki.dev" target="_blank" rel="noopener noreferrer">Live site</a>
@@ -254,37 +262,37 @@
           </div>
         </article>
 
-        <article class="work-card reveal" id="project-whot" style="--i: 1">
+        <article class="work-card reveal" id="project-engine" style="--i: 1">
           <div class="card-tilt">
             <div class="flip-inner">
               <div class="flip-face flip-front">
-                <button class="card-hit" type="button" aria-expanded="false" aria-controls="back-whot" aria-labelledby="name-whot" aria-describedby="line-whot">
+                <button class="card-hit" type="button" aria-expanded="false" aria-controls="back-engine" aria-labelledby="name-engine" aria-describedby="line-engine">
                   <span class="card-rule" aria-hidden="true"></span>
                   <span class="card-top">
                     <span class="card-id"><span class="card-num">02</span><span class="card-suit is-amber" aria-hidden="true">★</span></span>
                     <span class="card-live">live ↗</span>
                   </span>
-                  <span class="card-name" id="name-whot">Whot</span>
-                  <span class="card-line" id="line-whot">Nigerian Whot with a rules engine, an AI table and realtime rooms. Play it right here.</span>
+                  <span class="card-name" id="name-engine">Inside the Engine</span>
+                  <span class="card-line" id="line-engine">A SQL engine you can watch run, from tokens and plans down to B-tree pages and WAL frames.</span>
                   <span class="card-tags">
-                    <span>JavaScript</span><span>Node.js</span><span>Socket.IO</span><span>Docker</span>
+                    <span>JavaScript</span><span>Vite</span><span>SQL</span>
                   </span>
                   <span class="card-hint">flip for links ↻</span>
                 </button>
               </div>
-              <div class="flip-face flip-back" id="back-whot" inert>
+              <div class="flip-face flip-back" id="back-engine" inert>
                 <div class="back-top">
-                  <img class="back-logo" src="assets/projects/whot.svg" alt="" width="40" height="40" loading="lazy" />
+                  <img class="back-logo" src="assets/projects/engine.svg" alt="" width="40" height="40" loading="lazy" />
                   <div>
-                    <p class="back-kicker">realtime multiplayer</p>
-                    <h3 class="back-name">Whot</h3>
+                    <p class="back-kicker">database internals</p>
+                    <h3 class="back-name">Inside the Engine</h3>
                   </div>
                 </div>
-                <p class="back-text">Rooms by code, an AI opponent, and a rules engine with automated tests. The server runs on Node.js and Socket.IO, shipped in Docker.</p>
-                <p class="back-stack">JavaScript, Node.js, Socket.IO, Docker</p>
+                <p class="back-text">Type a query and follow it through the lexer, the AST, the planner, the B-tree pages it reads and the WAL frames a write produces. The browser runs the same engine source as the CLI.</p>
+                <p class="back-stack">JavaScript, Vite, in-memory file system</p>
                 <div class="back-actions">
-                  <button class="back-btn is-amber" type="button" data-open-room="whot">Play here</button>
-                  <a class="back-btn" href="https://github.com/Aphoe4x/whot" target="_blank" rel="noopener noreferrer">Code</a>
+                  <a class="back-btn is-amber" href="https://aphoe4x.github.io/inside-the-engine/" target="_blank" rel="noopener noreferrer">Live site</a>
+                  <a class="back-btn" href="https://github.com/Aphoe4x/inside-the-engine" target="_blank" rel="noopener noreferrer">Code</a>
                 </div>
                 <button class="back-close" type="button">Flip back</button>
               </div>
@@ -368,43 +376,196 @@
           </div>
         </article>
 
-        <article class="work-card reveal" id="project-todo" style="--i: 4">
+        <article class="work-card reveal" id="project-radar" style="--i: 4">
           <div class="card-tilt">
             <div class="flip-inner">
               <div class="flip-face flip-front">
-                <button class="card-hit" type="button" aria-expanded="false" aria-controls="back-todo" aria-labelledby="name-todo" aria-describedby="line-todo">
+                <button class="card-hit" type="button" aria-expanded="false" aria-controls="back-radar" aria-labelledby="name-radar" aria-describedby="line-radar">
                   <span class="card-rule" aria-hidden="true"></span>
                   <span class="card-top">
                     <span class="card-id"><span class="card-num">05</span><span class="card-suit is-amber" aria-hidden="true">♠</span></span>
                     <span class="card-live">live ↗</span>
                   </span>
-                  <span class="card-name" id="name-todo">Todo List</span>
-                  <span class="card-line" id="line-todo">Tasks, a calendar, a kanban board, a Pomodoro timer and dark mode.</span>
+                  <span class="card-name" id="name-radar">Job radar</span>
+                  <span class="card-line" id="line-radar">Worldwide remote jobs for Nigeria-based applicants, ranked by fit and recency.</span>
                   <span class="card-tags">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    <span>Laravel</span><span>FrankenPHP</span><span>Docker</span>
                   </span>
                   <span class="card-hint">flip for links ↻</span>
                 </button>
               </div>
-              <div class="flip-face flip-back" id="back-todo" inert>
+              <div class="flip-face flip-back" id="back-radar" inert>
                 <div class="back-top">
-                  <img class="back-logo" src="assets/projects/todo.svg" alt="" width="40" height="40" loading="lazy" />
+                  <img class="back-logo" src="assets/projects/radar.svg" alt="" width="40" height="40" loading="lazy" />
                   <div>
-                    <p class="back-kicker">vanilla javascript</p>
-                    <h3 class="back-name">Todo List</h3>
+                    <p class="back-kicker">job discovery</p>
+                    <h3 class="back-name">Job radar</h3>
                   </div>
                 </div>
-                <p class="back-text">Priorities, due dates, filters, a calendar, drag and drop and a Pomodoro timer. Vanilla HTML, CSS and JavaScript, no build step.</p>
-                <p class="back-stack">HTML, CSS, JavaScript</p>
+                <p class="back-text">Pulls roles from eight public APIs and feeds, drops the ones that will not hire in Nigeria, and ranks the rest by fit and recency. Laravel and FrankenPHP in a container on Vercel, with a static mirror on GitHub Pages.</p>
+                <p class="back-stack">Laravel, FrankenPHP, Docker, Vercel</p>
                 <div class="back-actions">
-                  <a class="back-btn is-amber" href="https://todo-list-afolabi.netlify.app" target="_blank" rel="noopener noreferrer">Live site</a>
-                  <a class="back-btn" href="https://github.com/Aphoe4x/todo-list" target="_blank" rel="noopener noreferrer">Code</a>
+                  <a class="back-btn is-amber" href="https://job-radar-ivory-one.vercel.app/jobs" target="_blank" rel="noopener noreferrer">Live site</a>
+                  <a class="back-btn" href="https://github.com/Aphoe4x/job-radar" target="_blank" rel="noopener noreferrer">Code</a>
                 </div>
                 <button class="back-close" type="button">Flip back</button>
               </div>
             </div>
           </div>
         </article>
+      </div>
+
+      <div class="all-projects" id="all-projects" hidden>
+        <div class="all-projects-head">
+          <p class="label">everything</p>
+          <p class="all-projects-note">Selected work, earlier builds, experiments and Ziki contributions.</p>
+        </div>
+
+        <div class="project-group">
+          <h3 class="project-group-title">Selected work</h3>
+          <ul class="project-rows">
+            <li class="project-row">
+              <a class="project-name" href="https://ziki.dev" target="_blank" rel="noopener noreferrer">Ziki</a>
+              <p class="project-desc">Contributed to an AI issue tracker where agents claim work and humans gate merges.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://aphoe4x.github.io/inside-the-engine/" target="_blank" rel="noopener noreferrer">Inside the Engine</a>
+              <p class="project-desc">A SQL engine you can watch run, from tokens to B-tree pages and WAL frames.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/inside-the-engine" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://job-radar-ivory-one.vercel.app/jobs" target="_blank" rel="noopener noreferrer">Job radar</a>
+              <p class="project-desc">Worldwide remote roles for Nigeria-based applicants, ranked by fit and recency.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/job-radar" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://shop-website-dun.vercel.app" target="_blank" rel="noopener noreferrer">shop-website</a>
+              <p class="project-desc">Online shop with a catalogue, cart, checkout, orders and Google sign-in.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/shop-website" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://book-with-aphoe.onrender.com" target="_blank" rel="noopener noreferrer">Book with Aphoe</a>
+              <p class="project-desc">Booking marketplace with roles and double-booking prevention.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/mini-booking-system" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="project-group">
+          <h3 class="project-group-title">More shipped</h3>
+          <ul class="project-rows">
+            <li class="project-row">
+              <a class="project-name" href="https://naija-whot.start.ng/" target="_blank" rel="noopener noreferrer">Whot</a>
+              <p class="project-desc">Nigerian card game with a rules engine and realtime rooms.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/whot" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://todo-list-afolabi.netlify.app" target="_blank" rel="noopener noreferrer">Todo List</a>
+              <p class="project-desc">Tasks, calendar, kanban and a Pomodoro timer in vanilla JavaScript.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/todo-list" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://aphoe4x.github.io/sql-from-scratch/" target="_blank" rel="noopener noreferrer">sql-from-scratch</a>
+              <p class="project-desc">SQL database from scratch in Node.js, with a planner and WAL.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/sql-from-scratch" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://aphoe4x.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+              <p class="project-desc">This card table portfolio.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/portfolio" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://aphoe4x.github.io/aphoe4x/" target="_blank" rel="noopener noreferrer">Profile README</a>
+              <p class="project-desc">Profile page with selected work and stack.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/aphoe4x" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://aphoe4x.github.io/" target="_blank" rel="noopener noreferrer">Earlier portfolio</a>
+              <p class="project-desc">Earlier portfolio site with a working contact form.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/aphoe4x.github.io" target="_blank" rel="noopener noreferrer">Code</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="project-group">
+          <h3 class="project-group-title">Ziki contributions</h3>
+          <ul class="project-rows">
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/ziki-outcome" target="_blank" rel="noopener noreferrer">Outcome inbox</a>
+              <p class="project-desc">Contributed an outcome-first inbox redesign.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/ziki-outcome-src" target="_blank" rel="noopener noreferrer">Source</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/ziki-spine" target="_blank" rel="noopener noreferrer">Decision spine</a>
+              <p class="project-desc">Contributed a draggable decision spine.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/ziki-brake" target="_blank" rel="noopener noreferrer">Human brake</a>
+              <p class="project-desc">Contributed a human brake on a running agent.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/ziki-baton" target="_blank" rel="noopener noreferrer">Agent handoff</a>
+              <p class="project-desc">Contributed an agent handoff prototype.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/ziki-dispute-design" target="_blank" rel="noopener noreferrer">Dispute design</a>
+              <p class="project-desc">Contributed a dispute section design draft.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/ziki-statement" target="_blank" rel="noopener noreferrer">Statement page</a>
+              <p class="project-desc">Contributed a statement page.</p>
+              <span class="project-links"><a href="https://github.com/Aphoe4x/ziki-statement-src" target="_blank" rel="noopener noreferrer">Source</a></span>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/ziki-sign" target="_blank" rel="noopener noreferrer">Signature flow</a>
+              <p class="project-desc">Contributed a signature flow.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="project-group">
+          <h3 class="project-group-title">Earlier work</h3>
+          <ul class="project-rows">
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/startng-whimsy" target="_blank" rel="noopener noreferrer">start.ng whimsy</a>
+              <p class="project-desc">Whimsical section for start.ng.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/orb-temple" target="_blank" rel="noopener noreferrer">Neon Runner</a>
+              <p class="project-desc">3D endless runner game.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/school" target="_blank" rel="noopener noreferrer">School</a>
+              <p class="project-desc">PHP authentication app with login and registration.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/UserAuth" target="_blank" rel="noopener noreferrer">UserAuth</a>
+              <p class="project-desc">Laravel authentication app.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/api" target="_blank" rel="noopener noreferrer">API</a>
+              <p class="project-desc">Small API project.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/login" target="_blank" rel="noopener noreferrer">Login</a>
+              <p class="project-desc">Login page.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/news" target="_blank" rel="noopener noreferrer">News</a>
+              <p class="project-desc">News page.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/playlist" target="_blank" rel="noopener noreferrer">Playlist</a>
+              <p class="project-desc">Playlist page.</p>
+            </li>
+            <li class="project-row">
+              <a class="project-name" href="https://github.com/Aphoe4x/news-test" target="_blank" rel="noopener noreferrer">News test</a>
+              <p class="project-desc">News test page.</p>
+            </li>
+          </ul>
+        </div>
+
+        <p class="all-projects-note">Forks and older scratch work are on <a href="https://github.com/Aphoe4x?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
       </div>
     </section>
 
@@ -465,7 +626,7 @@
           </div>
           <ul class="job-points">
             <li>Finalist in a competitive cohort building AI product features with agentic coding tools in a Git-based workflow.</li>
-            <li>Shipped full-stack features end to end: Ziki, an e-commerce app on React and Express, and containerised PHP services.</li>
+            <li>Contributed to Ziki and shipped an e-commerce app on React and Express, plus containerised PHP services.</li>
           </ul>
         </li>
 

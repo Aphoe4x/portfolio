@@ -867,6 +867,25 @@ html {
   height: 14px;
 }
 
+.head-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+a.shuffle {
+  margin-right: 0;
+  text-decoration: none;
+}
+
+#allProjectsBtn svg {
+  transition: transform 0.2s ease;
+}
+
+#allProjectsBtn.is-open svg {
+  transform: rotate(90deg);
+}
+
 .shuffle:hover,
 .shuffle:focus-visible {
   background: rgba(10, 10, 10, 0.05);
@@ -891,6 +910,107 @@ html {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.9rem;
+}
+
+.all-projects {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.all-projects-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+}
+
+.all-projects-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.all-projects-note a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.project-group {
+  margin-top: 1.35rem;
+}
+
+.project-group-title {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.project-rows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper-soft);
+}
+
+.project-name {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.project-name:hover,
+.project-name:focus-visible {
+  color: var(--accent-deep);
+}
+
+.project-desc {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.15rem;
+}
+
+.project-links a {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--faint);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.project-links a:hover,
+.project-links a:focus-visible {
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .work-card {
@@ -2089,6 +2209,10 @@ body.is-locked {
 
 @media (max-width: 720px) {
   .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-rows {
     grid-template-columns: 1fr;
   }
 
